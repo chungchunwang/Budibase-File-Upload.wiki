@@ -13,3 +13,6 @@ Note: You can also set accepted file types, which is not shown in the video.
 Or watch it on YouTube at a higher framerate.
 
 [![Demo Youtube Video](https://img.youtube.com/vi/WgVQgUfEvhM/0.jpg)](https://www.youtube.com/watch?v=WgVQgUfEvhM)
+
+## Other Tools
+This plugin also has a companion Repeater plugin so that you can display the files outside of a form. [Check it out here!](https://github.com/chungchunwang/Budibase-File-Repeater)
